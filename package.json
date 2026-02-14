@@ -1,0 +1,7 @@
+{
+  "name": "itzlyt-website",
+  "private": true,
+  "scripts": {
+    "build": "echo Build complete"
+  }
+}
